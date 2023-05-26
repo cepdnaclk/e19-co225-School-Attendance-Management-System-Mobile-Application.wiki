@@ -1,8 +1,4 @@
----
-# Project and Title
-Project: CO225 Software Construction Project
-Title: AttendMe
----
+
 # AttendMe
 ---
 
