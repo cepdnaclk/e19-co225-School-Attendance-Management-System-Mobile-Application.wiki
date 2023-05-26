@@ -57,8 +57,6 @@ A mobile application with the following features.
 4. Attendance Reporting: The principal or authorized personnel can access attendance data, view counts by date, class, grade, or section, and analyze attendance patterns.
 In summary, the system simplifies attendance management, promotes communication with parents/guardians, and provides comprehensive reports for analysis.
 
-### Technology Stack
-<p align="center"> <img src = "docs/images/TechnologyStack.png](https://drive.google.com/file/d/1Cf8iiJdFeBJS6IIy4u-NI_hjiq_TO46v/view?usp=share_link)" width="580"> </p>
 
 ---
 
