@@ -72,7 +72,7 @@ https://www.figma.com/team_invite/redeem/ika7gs1hDIBIM9D9mALdcP
 
 
 * ### Android Studio
-The library management system was significantly aided by Android Studio, the official Integrated Development Environment (IDE) for Android app development. With its extensive feature set and user-friendly interface for developers, Android Studio offered a solid framework for the project.
+The Attendance management system was significantly aided by Android Studio, the official Integrated Development Environment (IDE) for Android app development. With its extensive feature set and user-friendly interface for developers, Android Studio offered a solid framework for the project.
 
 Some key features of Android Studio that benefited the development process include:
 
@@ -87,6 +87,6 @@ Some key features of Android Studio that benefited the development process inclu
 * ### Firebase
 Firebase, a comprehensive mobile and web application development platform, was chosen as the database solution for the library management system. Firebase provided a range of services and tools that simplified the development process and enhanced the system's functionality.
 
-* Firebase Authentication: Firebase Authentication handled user authentication and authorization in the library management system. It allowed users to sign up, log in, and securely access their personalized accounts, ensuring data privacy and access control.
+* Firebase Authentication: Firebase Authentication handled user authentication and authorization in the Attendance management system. It allowed users to sign up, log in, and securely access their personalized accounts, ensuring data privacy and access control.
 
 ***
