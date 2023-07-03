@@ -72,7 +72,7 @@ https://www.figma.com/team_invite/redeem/ika7gs1hDIBIM9D9mALdcP
 
 
 * ### Android Studio
-The Attendance management system was significantly aided by Android Studio, the official Integrated Development Environment (IDE) for Android app development. With its extensive feature set and user-friendly interface for developers, Android Studio offered a solid framework for the project.
+The Student Attendance management system was significantly aided by Android Studio, the official Integrated Development Environment (IDE) for Android app development. With its extensive feature set and user-friendly interface for developers, Android Studio offered a solid framework for the project.
 
 Some key features of Android Studio that benefited the development process include:
 
@@ -80,12 +80,12 @@ Some key features of Android Studio that benefited the development process inclu
 
 * Layout Editor: The layout editor in Android Studio enabled developers to design the user interface (UI) of the application visually. It provided drag-and-drop functionality and real-time preview, allowing for rapid UI prototyping and development.
 
-* Emulator: Android Studio's built-in emulator provided a virtual Android device for testing the application. It allowed developers to run and debug the app on different virtual devices with various configurations, ensuring compatibility and smooth user experience across devices.
+* Emulator: Android Studio's built-in emulator provided a virtual Android device for testing the application. It allowed developers to run and debug the app on different virtual devices with various configurations, ensuring compatibility and a smooth user experience across devices.
 
 * Gradle Build System: Android Studio utilized the Gradle build system, which streamlined the build process and managed project dependencies. Gradle made it easier to add external libraries and maintain a modular project structure.
 
 * ### Firebase
-Firebase, a comprehensive mobile and web application development platform, was chosen as the database solution for the library management system. Firebase provided a range of services and tools that simplified the development process and enhanced the system's functionality.
+Firebase, a comprehensive mobile and web application development platform, was chosen as the database solution for the Student Attendance management system. Firebase provided a range of services and tools that simplified the development process and enhanced the system's functionality.
 
 * Firebase Authentication: Firebase Authentication handled user authentication and authorization in the Attendance management system. It allowed users to sign up, log in, and securely access their personalized accounts, ensuring data privacy and access control.
 
