@@ -25,7 +25,7 @@
 
 ---
 ## Overview
-There are many problems in the current attendence marking system such as, human errors, time wastage, infficency etc... To overcome those problems we will develop a mobile application with additional fetures such as, parents/guardians can check the students attendece, they can communicate with administrators/teachers, a notification to alert the absense of a student etc...
+There are many problems in the current attendence marking system such as, human errors, time wastage, inefficency etc... To overcome those problems we will develop a mobile application with additional fetures such as, parents/guardians can check the students attendece, they can communicate with administrators/teachers, a notification to alert the absense of a student etc...
 
 ## Problem Overview
 #### Human Error: 
