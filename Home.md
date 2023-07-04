@@ -91,3 +91,8 @@ Firebase, a comprehensive mobile and web application development platform, was c
 * Firebase Authentication: Firebase Authentication handled user authentication and authorization in the Attendance management system. It allowed users to sign up, log in, and securely access their personalized accounts, ensuring data privacy and access control.
 
 ***
+
+
+
+## Design and Implementation
+![Untitled Diagram drawio (1)](https://github.com/cepdnaclk/e19-co225-School-Attendance-Management-System-Mobile-Application/assets/115540141/d12886a6-a8f4-45d8-a836-1f49dfbe7dee)
